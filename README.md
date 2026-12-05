@@ -28,8 +28,8 @@ OwlSec is operated by **Owlsec LLC**, a limited liability company registered in 
 
 ## 🔓 Open source
 
-I am opening the source code of my tools one by one. So far I have opened **54 tools** (41 in Go, 13 in Python), each with its complete source under the GNU GPL-3.0. Before that, I had published 10 Python (Scapy-based) tools under the GNU GPL-2.0, so **64 tools** have their source public today. The rest are still proprietary for now.
+I am opening the source code of my tools one by one. So far I have opened **67 tools** (54 in Go, 13 in Python), each with its complete source under the GNU GPL-3.0. Before that, I had published 10 Python (Scapy-based) tools under the GNU GPL-2.0, so **77 tools** have their source public today. The rest are still proprietary for now.
 
-📅 **On 1 January 2027, every OwlSec tool will be open source.** The full list of all 64 is in the [owl-os README](https://github.com/owlsecx/owl-os#-open-source--my-progress).
+📅 **On 1 January 2027, every OwlSec tool will be open source.** The full list of all 77 is in the [owl-os README](https://github.com/owlsecx/owl-os#-open-source--my-progress).
 
 — Khaled.s.Haddad
