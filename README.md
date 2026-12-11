@@ -9,10 +9,15 @@
 
 OwlSec is operated by **Owlsec LLC**, a limited liability company registered in New Mexico, USA (formed November 5, 2026).
 
+## ⭐ Featured: OAnon 2.0
+
+**[OAnon](https://github.com/owlsecx/OAnon)** — privacy & anonymity control center. A private Tor instance with bridges and exit-country control, a hardened throw-away Firefox, an optional system-wide Tor mode with an nftables kill switch, MAC/hostname randomisation, a circuit monitor and a leak test. **Version 2.0, fully open source under the GNU GPL-3.0** — [read the source](https://github.com/owlsecx/OAnon) or [download v2.0.0](https://github.com/owlsecx/OAnon/releases/tag/v2.0.0).
+
 ## Headline tools
 
 | Tool | Role |
 | --- | --- |
+| [OAnon](https://github.com/owlsecx/OAnon) | Privacy & anonymity control center (Tor, kill switch, leak test) |
 | [OAD](https://github.com/owlsecx/OAD) | Active Directory offline auditor |
 | [OSQL](https://github.com/owlsecx/OSQL) | Professional SQL injection scanner |
 | [OSpecter](https://github.com/owlsecx/OSpecter) | Tactical port scanner & fingerprinting |
@@ -28,8 +33,8 @@ OwlSec is operated by **Owlsec LLC**, a limited liability company registered in 
 
 ## 🔓 Open source
 
-Owl OS ships **275+ original tools**. I am opening the source code of my OwlSec tools one by one. **119 OwlSec tools** have published source today: **110 under the GNU GPL-3.0** (57 in Go, 53 in Python) and **9 under the GNU GPL-2.0** (Python, Scapy-based). The remaining tools are being opened in batches.
+Owl OS ships **275+ original tools**. I am opening the source code of my OwlSec tools one by one. **120 OwlSec tools** have published source today: **111 under the GNU GPL-3.0** (57 in Go, 54 in Python) and **9 under the GNU GPL-2.0** (Python, Scapy-based). The remaining tools are being opened in batches.
 
-📅 **On 1 January 2027, every OwlSec tool will be open source.** The full list of all 119 is in the [owl-os README](https://github.com/owlsecx/owl-os#-open-source--my-progress).
+📅 **On 1 January 2027, every OwlSec tool will be open source.** The full list of all 120 is in the [owl-os README](https://github.com/owlsecx/owl-os#-open-source--my-progress).
 
 — Khaled.s.Haddad
